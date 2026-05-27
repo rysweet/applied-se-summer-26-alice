@@ -53,6 +53,12 @@ Clone it and try to build and run the tests.
 
 ---
 
+## TypeScript Port of Alice
+
+There is a nascent, agentic-driven TypeScript port of Alice at [alice-web-prototype](https://github.com/rysweet/alice-web-prototype). Clone it and take a look at the approach being taken to bring Alice to the web.
+
+---
+
 ## Planning Notes from the Agentic Work
 
 The agentic coding workstreams that built RabbitHole and eatme were planned and tracked in the [drinkme](https://github.com/rysweet/drinkme) repo. It contains:
