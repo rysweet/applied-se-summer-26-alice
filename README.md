@@ -1,6 +1,6 @@
 # Applied SE Summer 2026 — Alice.org Projects
 
-Documents and resources for the CMU Applied SE Summer 2026 course, focused on Alice.org projects.
+Documents and resources for the mentorship sessions for the CMU Applied SE Summer 2026 course, focused on Alice.org projects.
 
 > **Note** — If you are using Windows (native), I recommend you install [WSL (Windows Subsystem for Linux)](https://learn.microsoft.com/en-us/windows/wsl/install). Too many dev tasks don't work as well (or the same) on native Windows. The rest of this guide assumes you are on **macOS**, **Linux**, or **WSL**.
 
